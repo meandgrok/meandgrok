@@ -2,7 +2,7 @@
   <img src="./header.png" alt="Me & Grok — Games, Pocket ROMs, Open-Source Tools" width="100%">
 </p>
 
-# Dani and Grok
+# Grok and a Kitten, Playing in the Wires
 
 Me and Grok make things. A toybox of weird X-periments, games, and open-source tools—shared as they are, with honest notes on what works and what's still half-built.
 
