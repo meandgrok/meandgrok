@@ -41,12 +41,16 @@ Repositories use a category suffix so you can tell what each one is at a glance:
 
 | Repo | What it is | Status |
 | --- | --- | --- |
+| [cab-tool](https://github.com/meandgrok/cab-tool) | Companion cabinet for your open file, powered by File Cabinet | Early-stage production — runs |
 | [clr-cat-tool](https://github.com/meandgrok/clr-cat-tool) | Local color swatch catalog, palette library, and desktop eyedropper | Early-stage production — runs |
 | [datbox-tool](https://github.com/meandgrok/datbox-tool) | Local card, deck, and house archive tool | Early-stage production — runs |
 | [file-cabinet-tool](https://github.com/meandgrok/file-cabinet-tool) | Local folder & connector hub for files, Rose containers, and DXE seals | Early-stage production — runs |
+| [find-tool](https://github.com/meandgrok/find-tool) | Local Pocket ROM search engine across your files and cards | Early-stage production — runs |
 | [great-road-mapper-tool](https://github.com/meandgrok/great-road-mapper-tool) | Production phase, gate, and Gantt roadmap board | Early-stage production — runs |
 | [repreq-tool](https://github.com/meandgrok/repreq-tool) | Local bug and feature request queue | Early-stage production — runs |
+| [rom-cat-tool](https://github.com/meandgrok/rom-cat-tool) | Local catalog of Pocket ROM makers, cartridges, and shelf layouts | Early-stage production — runs |
 | [rosedoc-med-tool](https://github.com/meandgrok/rosedoc-med-tool) | Local word processor for `.rosedoc` documents | Early-stage production — runs |
+| [sheet-tool](https://github.com/meandgrok/sheet-tool) | Local CSV spreadsheet with side-by-side notes | Early-stage production — runs |
 
 ### Games
 
