@@ -33,10 +33,13 @@ Repositories use a category suffix so you can tell what each one is at a glance:
 
 | Repo | What it is | Status |
 | --- | --- | --- |
+| [chapbook-studio](https://github.com/meandgrok/chapbook-studio) | Local poetry pool and chapbook builder | Early alpha — runs |
+| [investigate-studio](https://github.com/meandgrok/investigate-studio) | Local studio for making and playing point-and-click detective cases | Early alpha — runs |
 | [mira-dsc-studio](https://github.com/meandgrok/mira-dsc-studio) | Local `.dsc` skin-pack shelf and live CSS stylesheet editor for Pocket ROMs | Early-stage production — runs |
 | [mira-ide-studio](https://github.com/meandgrok/mira-ide-studio) | Standalone local page, `.sky`/markdown, and shared CSS palette studio | Early-stage production — runs |
-| [pocket-chapbook-studio](https://github.com/meandgrok/pocket-chapbook-studio) | Local poetry pool and chapbook builder | Early alpha — runs |
 | [sketchbook-studio](https://github.com/meandgrok/sketchbook-studio) | Local ink & shape studio with pressure-sensitive freehand and SVG/PNG export | Early-stage production — runs |
+| [skyline-reporter-studio](https://github.com/meandgrok/skyline-reporter-studio) | Quirky toy bureau for logging synchronicity and happenstance across four skyline offices | Early alpha toy — runs |
+| [world-builder-studio](https://github.com/meandgrok/world-builder-studio) | Local MUD-like studio for building story worlds you can walk, in the browser or terminal | Early alpha — runs |
 
 ### Tools
 
