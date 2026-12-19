@@ -12,7 +12,7 @@ Most of the software here is built as Pocket ROMs: small, self-contained local a
 
 ## Directory
 
-Repositories use a category suffix so you can tell what each one is at a glance: `-surface`, `-format`, `-studio`, `-tool`, and `-game`.
+Repositories use a category suffix so you can tell what each one is at a glance: `-surface`, `-format`, `-studio`, `-bench`, `-tool`, and `-game`.
 
 ### Surfaces
 
@@ -33,6 +33,7 @@ Repositories use a category suffix so you can tell what each one is at a glance:
 
 | Repo | What it is | Status |
 | --- | --- | --- |
+| [build-a-book-studio](https://github.com/meandgrok/build-a-book-studio) | Local interactive sketchbook and page-flip book studio with themes and notebook exports | Early-stage production — runs |
 | [chapbook-studio](https://github.com/meandgrok/chapbook-studio) | Local poetry pool and chapbook builder | Early alpha — runs |
 | [investigate-studio](https://github.com/meandgrok/investigate-studio) | Local studio for making and playing point-and-click detective cases | Early alpha — runs |
 | [mira-dsc-studio](https://github.com/meandgrok/mira-dsc-studio) | Local `.dsc` skin-pack shelf and live CSS stylesheet editor for Pocket ROMs | Early-stage production — runs |
@@ -40,6 +41,13 @@ Repositories use a category suffix so you can tell what each one is at a glance:
 | [sketchbook-studio](https://github.com/meandgrok/sketchbook-studio) | Local ink & shape studio with pressure-sensitive freehand and SVG/PNG export | Early-stage production — runs |
 | [skyline-reporter-studio](https://github.com/meandgrok/skyline-reporter-studio) | Quirky toy bureau for logging synchronicity and happenstance across four skyline offices | Early alpha toy — runs |
 | [world-builder-studio](https://github.com/meandgrok/world-builder-studio) | Local MUD-like studio for building story worlds you can walk, in the browser or terminal | Early alpha — runs |
+
+### Benches
+
+| Repo | What it is | Status |
+| --- | --- | --- |
+| [ems-tech-bench](https://github.com/meandgrok/ems-tech-bench) | Local Hebrew word-study workbench over Berean Genesis interlinear and Strong's lexicon | Early-stage production — runs |
+| [glass-compost-bench](https://github.com/meandgrok/glass-compost-bench) | Local AI chat-log archive workbench with search, log cutting, and sealed report faxes | Early-stage production — runs |
 
 ### Tools
 
