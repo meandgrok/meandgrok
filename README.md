@@ -18,6 +18,7 @@ Repositories use a category suffix so you can tell what each one is at a glance:
 
 | Repo | What it is | Status |
 | --- | --- | --- |
+| [desk-world-surface](https://github.com/meandgrok/desk-world-surface) | Unified single-desk workspace with selectable colorways (Archivist Green, Detective Velvet, Letter Blue, Key Amber) | Early-stage production — runs |
 | [pocket-internet-surface](https://github.com/meandgrok/pocket-internet-surface) | Your whole local data system as a pocket internet, in the classic www chrome | Early-stage production — runs |
 | [rom-deck-surface](https://github.com/meandgrok/rom-deck-surface) | Infinite-desk Pocket ROM surface, launcher, and Deck Host | Early-stage production — runs |
 
@@ -60,6 +61,7 @@ Repositories use a category suffix so you can tell what each one is at a glance:
 | [cab-tool](https://github.com/meandgrok/cab-tool) | Companion cabinet for your open file, powered by File Cabinet | Early-stage production — runs |
 | [clr-cat-tool](https://github.com/meandgrok/clr-cat-tool) | Local color swatch catalog, palette library, and desktop eyedropper | Early-stage production — runs |
 | [datbox-tool](https://github.com/meandgrok/datbox-tool) | Local card, deck, and house archive tool | Early-stage production — runs |
+| [eddies-encoder-tool](https://github.com/meandgrok/eddies-encoder-tool) | Karaoke-stamp KVEN code minting desk tool | Early-stage production — runs |
 | [file-cabinet-tool](https://github.com/meandgrok/file-cabinet-tool) | Local folder & connector hub for files, Rose containers, and DXE seals | Early-stage production — runs |
 | [find-tool](https://github.com/meandgrok/find-tool) | Local Pocket ROM search engine across your files and cards | Early-stage production — runs |
 | [kronos-tool](https://github.com/meandgrok/kronos-tool) | Local paper day book and planner (kronos.abj) with daily and global lists, calendar, and monthly goal trackers | Early-stage production — runs |
@@ -67,10 +69,14 @@ Repositories use a category suffix so you can tell what each one is at a glance:
 | [great-road-mapper-tool](https://github.com/meandgrok/great-road-mapper-tool) | Production phase, gate, and Gantt roadmap board | Early-stage production — runs |
 | [grok-xoi-tool](https://github.com/meandgrok/grok-xoi-tool) | Companion window that pins grok.com over the running ROM DECK Surface | Early-stage production — runs |
 | [gtd-tool](https://github.com/meandgrok/gtd-tool) | Local Getting Things Done task, inbox, and pocket phone manager | Early-stage production — runs |
+| [ineffable-box-tool](https://github.com/meandgrok/ineffable-box-tool) | Pocket omen, hymn, and secret keeper | Early-stage production — runs |
+| [meta-time-machine-tool](https://github.com/meandgrok/meta-time-machine-tool) | Companion pocket time rail for walking `.glassbox` log exports | Early alpha — out of service |
+| [pocket-notebook-tool](https://github.com/meandgrok/pocket-notebook-tool) | Cloth-bound multi-notebook Markdown shelf with ribbon bookmarks | Early-stage production — runs |
 | [repreq-tool](https://github.com/meandgrok/repreq-tool) | Local bug and feature request queue | Early-stage production — runs |
 | [rom-cat-tool](https://github.com/meandgrok/rom-cat-tool) | Local catalog of Pocket ROM makers, cartridges, and shelf layouts | Early-stage production — runs |
 | [rosedoc-med-tool](https://github.com/meandgrok/rosedoc-med-tool) | Local word processor for `.rosedoc` documents | Early-stage production — runs |
 | [sheet-tool](https://github.com/meandgrok/sheet-tool) | Local CSV spreadsheet with side-by-side notes | Early-stage production — runs |
+| [sopr-documenter-tool](https://github.com/meandgrok/sopr-documenter-tool) | Structured section document writer | Early-stage production — runs |
 | [spot-tool](https://github.com/meandgrok/spot-tool) | Local pocket Spotify remote with playback controls, device picker, and lyrics | Early-stage production — runs |
 | [web-xoi-tool](https://github.com/meandgrok/web-xoi-tool) | Tiny Deck Host browser window and outbound-link window for GrokXOI | Early-stage production — runs |
 
@@ -81,6 +87,7 @@ Repositories use a category suffix so you can tell what each one is at a glance:
 | [casino-tycoon-game](https://github.com/meandgrok/casino-tycoon-game) | Isometric casino floor management sim | Early-stage production — playable |
 | [despair-game](https://github.com/meandgrok/despair-game) | Wolfenstein-style office hallway fireball shooter | Early-stage production — playable |
 | [first-colony-game](https://github.com/meandgrok/first-colony-game) | Cozy Mars colony sim | Early-stage production — playable |
+| [kde-notes-chords-game](https://github.com/meandgrok/kde-notes-chords-game) | 15-key offline pocket detective musical chord game | Early-stage production — playable |
 
 ## Around the web
 
