@@ -18,6 +18,7 @@ Repositories use a category suffix so you can tell what each one is at a glance:
 
 | Repo | What it is | Status |
 | --- | --- | --- |
+| [pocket-internet-surface](https://github.com/meandgrok/pocket-internet-surface) | Your whole local data system as a pocket internet, in the classic www chrome | Early-stage production — runs |
 | [rom-deck-surface](https://github.com/meandgrok/rom-deck-surface) | Infinite-desk Pocket ROM surface, launcher, and Deck Host | Early-stage production — runs |
 
 ### Formats & Specs
