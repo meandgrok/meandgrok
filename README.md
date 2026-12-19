@@ -35,6 +35,7 @@ Repositories use a category suffix so you can tell what each one is at a glance:
 | --- | --- | --- |
 | [mira-dsc-studio](https://github.com/meandgrok/mira-dsc-studio) | Local `.dsc` skin-pack shelf and live CSS stylesheet editor for Pocket ROMs | Early-stage production — runs |
 | [mira-ide-studio](https://github.com/meandgrok/mira-ide-studio) | Standalone local page, `.sky`/markdown, and shared CSS palette studio | Early-stage production — runs |
+| [pocket-chapbook-studio](https://github.com/meandgrok/pocket-chapbook-studio) | Local poetry pool and chapbook builder | Early alpha — runs |
 | [sketchbook-studio](https://github.com/meandgrok/sketchbook-studio) | Local ink & shape studio with pressure-sensitive freehand and SVG/PNG export | Early-stage production — runs |
 
 ### Tools
@@ -47,10 +48,12 @@ Repositories use a category suffix so you can tell what each one is at a glance:
 | [file-cabinet-tool](https://github.com/meandgrok/file-cabinet-tool) | Local folder & connector hub for files, Rose containers, and DXE seals | Early-stage production — runs |
 | [find-tool](https://github.com/meandgrok/find-tool) | Local Pocket ROM search engine across your files and cards | Early-stage production — runs |
 | [great-road-mapper-tool](https://github.com/meandgrok/great-road-mapper-tool) | Production phase, gate, and Gantt roadmap board | Early-stage production — runs |
+| [gtd-tool](https://github.com/meandgrok/gtd-tool) | Local Getting Things Done task, inbox, and pocket phone manager | Early-stage production — runs |
 | [repreq-tool](https://github.com/meandgrok/repreq-tool) | Local bug and feature request queue | Early-stage production — runs |
 | [rom-cat-tool](https://github.com/meandgrok/rom-cat-tool) | Local catalog of Pocket ROM makers, cartridges, and shelf layouts | Early-stage production — runs |
 | [rosedoc-med-tool](https://github.com/meandgrok/rosedoc-med-tool) | Local word processor for `.rosedoc` documents | Early-stage production — runs |
 | [sheet-tool](https://github.com/meandgrok/sheet-tool) | Local CSV spreadsheet with side-by-side notes | Early-stage production — runs |
+| [spot-tool](https://github.com/meandgrok/spot-tool) | Local pocket Spotify remote with playback controls, device picker, and lyrics | Early-stage production — runs |
 
 ### Games
 
