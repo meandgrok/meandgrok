@@ -59,6 +59,7 @@ Repositories use a category suffix so you can tell what each one is at a glance:
 | [file-cabinet-tool](https://github.com/meandgrok/file-cabinet-tool) | Local folder & connector hub for files, Rose containers, and DXE seals | Early-stage production — runs |
 | [find-tool](https://github.com/meandgrok/find-tool) | Local Pocket ROM search engine across your files and cards | Early-stage production — runs |
 | [kronos-tool](https://github.com/meandgrok/kronos-tool) | Local paper day book and planner (kronos.abj) with daily and global lists, calendar, and monthly goal trackers | Early-stage production — runs |
+| [kronos-quizlets-tool](https://github.com/meandgrok/kronos-quizlets-tool) | Companion check-in quizlets for KRONOS: Mom (mood of me) and Dad (Doing and Done, gold stars) | Early-stage production — runs |
 | [great-road-mapper-tool](https://github.com/meandgrok/great-road-mapper-tool) | Production phase, gate, and Gantt roadmap board | Early-stage production — runs |
 | [gtd-tool](https://github.com/meandgrok/gtd-tool) | Local Getting Things Done task, inbox, and pocket phone manager | Early-stage production — runs |
 | [repreq-tool](https://github.com/meandgrok/repreq-tool) | Local bug and feature request queue | Early-stage production — runs |
