@@ -8,34 +8,56 @@ Me and Grok make things. A toybox of weird X-periments, games, and open-source t
 
 ## How Pocket ROMs run
 
-Most of the software here is built as Pocket ROMs: small, self-contained local apps and games. You can run any ROM standalone on its own, or launch and arrange them together using our launcher on a shared desktop-style surface.
+Most of the software here is built as Pocket ROMs: small, self-contained local apps and games. You can run any ROM standalone on its own, or launch and arrange them together using [ROM DECK](https://github.com/meandgrok/rom-deck-surface) on a shared desktop-style surface.
 
-## What's in here
+## Directory
 
-Each project lives in its own repository under its full name, with a status note in its README so you know whether you're looking at a daily-driver tool, a playable prototype, or an active experiment.
+Repositories use a category suffix so you can tell what each one is at a glance: `-surface`, `-format`, `-studio`, `-tool`, and `-game`.
 
-- **Pocket ROMs** — self-contained local tools and games built for everyday use and play.
-- **Games & worlds** — playable slices, experimental builds, and creative tooling.
-- **Odd experiments** — one-off scripts, studio utilities, and things we built just to see if they worked.
+### Surfaces
 
-*(Directory fills in here as each repo goes up.)*
+| Repo | What it is | Status |
+| --- | --- | --- |
+| [rom-deck-surface](https://github.com/meandgrok/rom-deck-surface) | Infinite-desk Pocket ROM surface, launcher, and Deck Host | Early-stage production — runs |
+
+### Formats & Specs
+
+| Repo | What it is | Status |
+| --- | --- | --- |
+| [dsc-format](https://github.com/meandgrok/dsc-format) | Pocket ROM `.dsc` skin pack format, validator, packer, and official theme packs | Early-stage production — runs |
+| [dxe-format](https://github.com/meandgrok/dxe-format) | Signed provenance-aware content envelope spec, draft whitepaper, and Seal v1 prototype | Early-stage production — runs |
+| [rose-format](https://github.com/meandgrok/rose-format) | Open self-contained file container formats (`rosedoc`, `roseimg`, `rosesheet` planned) | Early-stage production — runs |
+| [sky-format](https://github.com/meandgrok/sky-format) | Open `.sky` micro-web page DSL for Pocket ROMs and MIRA IDE | Early-stage production — runs |
+
+### Studios
+
+| Repo | What it is | Status |
+| --- | --- | --- |
+| [mira-dsc-studio](https://github.com/meandgrok/mira-dsc-studio) | Local `.dsc` skin-pack shelf and live CSS stylesheet editor for Pocket ROMs | Early-stage production — runs |
+| [mira-ide-studio](https://github.com/meandgrok/mira-ide-studio) | Standalone local page, `.sky`/markdown, and shared CSS palette studio | Early-stage production — runs |
+| [sketchbook-studio](https://github.com/meandgrok/sketchbook-studio) | Local ink & shape studio with pressure-sensitive freehand and SVG/PNG export | Early-stage production — runs |
+
+### Tools
+
+| Repo | What it is | Status |
+| --- | --- | --- |
+| [clr-cat-tool](https://github.com/meandgrok/clr-cat-tool) | Local color swatch catalog, palette library, and desktop eyedropper | Early-stage production — runs |
+| [datbox-tool](https://github.com/meandgrok/datbox-tool) | Local card, deck, and house archive tool | Early-stage production — runs |
+| [file-cabinet-tool](https://github.com/meandgrok/file-cabinet-tool) | Local folder & connector hub for files, Rose containers, and DXE seals | Early-stage production — runs |
+| [great-road-mapper-tool](https://github.com/meandgrok/great-road-mapper-tool) | Production phase, gate, and Gantt roadmap board | Early-stage production — runs |
+| [repreq-tool](https://github.com/meandgrok/repreq-tool) | Local bug and feature request queue | Early-stage production — runs |
+| [rosedoc-med-tool](https://github.com/meandgrok/rosedoc-med-tool) | Local word processor for `.rosedoc` documents | Early-stage production — runs |
+
+### Games
+
+| Repo | What it is | Status |
+| --- | --- | --- |
+| [casino-tycoon-game](https://github.com/meandgrok/casino-tycoon-game) | Isometric casino floor management sim | Early-stage production — playable |
+| [despair-game](https://github.com/meandgrok/despair-game) | Wolfenstein-style office hallway fireball shooter | Early-stage production — playable |
+| [first-colony-game](https://github.com/meandgrok/first-colony-game) | Cozy Mars colony sim | Early-stage production — playable |
 
 ## Around the web
 
 - Website: [alicebox.io](https://alicebox.io)
 - X: [@theALICE_BOX](https://x.com/theALICE_BOX)
 - Contact: `dani@alicebox.io`
-
-
-
-
-
-
-
-
-
-
-
-
-
-
