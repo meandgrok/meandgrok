@@ -33,6 +33,7 @@ Repositories use a category suffix so you can tell what each one is at a glance:
 
 | Repo | What it is | Status |
 | --- | --- | --- |
+| [arch-i-tech-studio](https://github.com/meandgrok/arch-i-tech-studio) | Local page layout and product mockup studio | Early-stage production — runs |
 | [build-a-book-studio](https://github.com/meandgrok/build-a-book-studio) | Local interactive sketchbook and page-flip book studio with themes and notebook exports | Early-stage production — runs |
 | [chapbook-studio](https://github.com/meandgrok/chapbook-studio) | Local poetry pool and chapbook builder | Early alpha — runs |
 | [investigate-studio](https://github.com/meandgrok/investigate-studio) | Local studio for making and playing point-and-click detective cases | Early alpha — runs |
@@ -48,6 +49,8 @@ Repositories use a category suffix so you can tell what each one is at a glance:
 | --- | --- | --- |
 | [ems-tech-bench](https://github.com/meandgrok/ems-tech-bench) | Local Hebrew word-study workbench over Berean Genesis interlinear and Strong's lexicon | Early-stage production — runs |
 | [glass-compost-bench](https://github.com/meandgrok/glass-compost-bench) | Local AI chat-log archive workbench with search, log cutting, and sealed report faxes | Early-stage production — runs |
+| [mem-deck-bench](https://github.com/meandgrok/mem-deck-bench) | Local visual card-board workbench for writing, edging, arranging, and stringing memory and lore cards across decks | Early-stage production — runs |
+| [terminal-cross-bench](https://github.com/meandgrok/terminal-cross-bench) | The Terminal Cross (mira.ttc): dual-station terminal workbench with per-color files, glass import, and rosedoc notes | Early-stage production — runs |
 
 ### Tools
 
