@@ -71,7 +71,6 @@ Repositories use a category suffix so you can tell what each one is at a glance:
 | [gtd-tool](https://github.com/meandgrok/gtd-tool) | Local Getting Things Done task, inbox, and pocket phone manager | Early-stage production — runs |
 | [ineffable-box-tool](https://github.com/meandgrok/ineffable-box-tool) | Pocket omen, hymn, and secret keeper | Early-stage production — runs |
 | [meta-time-machine-tool](https://github.com/meandgrok/meta-time-machine-tool) | Companion pocket time rail for walking `.glassbox` log exports | Early alpha — out of service |
-| [pocket-notebook-tool](https://github.com/meandgrok/pocket-notebook-tool) | Cloth-bound multi-notebook Markdown shelf with ribbon bookmarks | Early-stage production — runs |
 | [repreq-tool](https://github.com/meandgrok/repreq-tool) | Local bug and feature request queue | Early-stage production — runs |
 | [rom-cat-tool](https://github.com/meandgrok/rom-cat-tool) | Local catalog of Pocket ROM makers, cartridges, and shelf layouts | Early-stage production — runs |
 | [rosedoc-med-tool](https://github.com/meandgrok/rosedoc-med-tool) | Local word processor for `.rosedoc` documents | Early-stage production — runs |
