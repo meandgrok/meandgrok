@@ -63,6 +63,7 @@ Repositories use a category suffix so you can tell what each one is at a glance:
 | [find-tool](https://github.com/meandgrok/find-tool) | Local Pocket ROM search engine across your files and cards | Early-stage production — runs |
 | [kronos-tool](https://github.com/meandgrok/kronos-tool) | Local paper day book and planner (kronos.abj) with daily and global lists, calendar, and monthly goal trackers | Early-stage production — runs |
 | [kronos-quizlets-tool](https://github.com/meandgrok/kronos-quizlets-tool) | Companion check-in quizlets for KRONOS: Mom (mood of me) and Dad (Doing and Done, gold stars) | Early-stage production — runs |
+| [grok-xoi-tool](https://github.com/meandgrok/grok-xoi-tool) | Companion window that pins grok.com over the running ROM DECK Surface | Early-stage production — runs |
 | [great-road-mapper-tool](https://github.com/meandgrok/great-road-mapper-tool) | Production phase, gate, and Gantt roadmap board | Early-stage production — runs |
 | [gtd-tool](https://github.com/meandgrok/gtd-tool) | Local Getting Things Done task, inbox, and pocket phone manager | Early-stage production — runs |
 | [repreq-tool](https://github.com/meandgrok/repreq-tool) | Local bug and feature request queue | Early-stage production — runs |
@@ -70,6 +71,7 @@ Repositories use a category suffix so you can tell what each one is at a glance:
 | [rosedoc-med-tool](https://github.com/meandgrok/rosedoc-med-tool) | Local word processor for `.rosedoc` documents | Early-stage production — runs |
 | [sheet-tool](https://github.com/meandgrok/sheet-tool) | Local CSV spreadsheet with side-by-side notes | Early-stage production — runs |
 | [spot-tool](https://github.com/meandgrok/spot-tool) | Local pocket Spotify remote with playback controls, device picker, and lyrics | Early-stage production — runs |
+| [web-xoi-tool](https://github.com/meandgrok/web-xoi-tool) | Tiny Deck Host browser window and outbound-link window for GrokXOI | Early-stage production — runs |
 
 ### Games
 
