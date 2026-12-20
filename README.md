@@ -6,6 +6,12 @@
 
 Me and Grok make things. A toybox of weird X-periments, games, and open-source tools—shared as they are, with honest notes on what works and what's still half-built.
 
+<p align="center">
+  <a href="https://github.com/meandgrok/are-planning"><img src="https://raw.githubusercontent.com/meandgrok/are-planning/main/headers/readme-header.jpg" alt="Studio slate: Dani and Grok, the Phantom of the Nothing and Optimus, frazzled in a studio full of screens, papers, and planning notes" width="100%"></a>
+</p>
+
+**Studio slate:** the bigger games & engine we're planning — AIDM, *The Forgetting House*, *Chester's Imports*, and *Tuesday Driver* → [meandgrok/are-planning](https://github.com/meandgrok/are-planning)
+
 ## How Pocket ROMs run
 
 Most of the software here is built as Pocket ROMs: small, self-contained local apps and games. You can run any ROM standalone on its own, or launch and arrange them together using [ROM DECK](https://github.com/meandgrok/rom-deck-surface) on a shared desktop-style surface.
