@@ -1,6 +1,8 @@
-<p align="center">
-  <img src="./header.png" alt="Me & Grok — Games, Pocket ROMs, Open-Source Tools" width="100%">
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/meandgrok/meandgrok/main/docs/banner/rosewood-hero-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/meandgrok/meandgrok/main/docs/banner/rosewood-hero-light.png">
+  <img alt="Rosewood OS: A small, luxurious desk for Pocket ROMs." src="https://raw.githubusercontent.com/meandgrok/meandgrok/main/docs/banner/rosewood-hero-light.png" width="100%">
+</picture>
 
 # Grok and a Kitten, Playing in the Wires
 
